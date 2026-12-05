@@ -1,4 +1,4 @@
-package ex_02_Interview_Questions;
+package ex_03_Interview_Questions;
 
 public class Lab009_Triangle_Classifier_Interview_Q {
     static void main(String[] args) {

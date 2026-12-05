@@ -2,11 +2,12 @@ package Java_Practice;
 
 public class Type_Casting_Practise {
     static void main(String[] args) {
-        byte A=123;
-        int B=(int)A; //Widening Implicit
+        short a=10;
+        int b=(int)a;
+        System.out.println(b);
 
-        float C=1.12f;
-        byte D=(byte)C;
-        System.out.println(D);
+        int c=100;
+        short d=(short) c;
+        System.out.println(d);
     }
 }

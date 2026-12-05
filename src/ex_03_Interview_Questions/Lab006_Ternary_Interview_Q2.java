@@ -1,4 +1,4 @@
-package ex_02_Interview_Questions;
+package ex_03_Interview_Questions;
 
 public class Lab006_Ternary_Interview_Q2 {
     static void main(String[] args) {

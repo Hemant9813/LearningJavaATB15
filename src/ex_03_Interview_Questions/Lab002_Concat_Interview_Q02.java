@@ -1,4 +1,4 @@
-package ex_02_Interview_Questions;
+package ex_03_Interview_Questions;
 
 public class Lab002_Concat_Interview_Q02 {
     static void main(String[] args) {
